@@ -12,7 +12,7 @@ claude plugin marketplace add freeflow-dictation/freeflow-dictation-plugins
 
 | Plugin | What it does | Install |
 | :- | :- | :- |
-| [`freeflow-dictation`](https://github.com/freeflow-dictation/freeflow-dictation-claude-plugin) | Answer Claude Code's plan, question and permission prompts by voice, on-device. Requires FreeFlow Dictation for macOS. | `claude plugin install freeflow-dictation@freeflow-dictation` |
+| [`freeflow-dictation`](https://github.com/freeflow-dictation/freeflow-dictation-claude-plugin) | Answer Claude Code's plan and question prompts by voice (permission prompts stay click-only), on-device. Requires FreeFlow Dictation for macOS. | `claude plugin install freeflow-dictation@freeflow-dictation` |
 
 Or, on Claude Code 2.1.292 or later, add the marketplace and install in one line:
 
